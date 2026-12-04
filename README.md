@@ -220,3 +220,5 @@ flutter pub get
 ---
 
 Dibuat dengan Flutter 💙
+#   M o b i l e - L a n j u t a n - p u r w a  
+ 
